@@ -1,0 +1,7 @@
+*.pt
+*.jpg
+dataset/
+runs/
+tools/
+envs/
+*.txt
