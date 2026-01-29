@@ -1,5 +1,5 @@
 *.pt
-*.jpg
+
 dataset/
 runs/
 tools/
